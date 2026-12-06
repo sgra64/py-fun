@@ -29,7 +29,8 @@
  ! -path ./\*/collections
  ! -path ./\*/expressions
  ! -path ./\*/recursion
- ! -path ./\*/data-streams
+ ! -path ./\*/streams
+ ! -path ./\*/graphs
 
  # preserve other project folders
  ! -path ./markup\*
